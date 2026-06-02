@@ -10,7 +10,8 @@ def get_db_connection():
         host=os.environ.get("DB_HOST", "db"),
         database=os.environ.get("DB_NAME", "appdb"),
         user=os.environ.get("DB_USER", "postgres"),
-        password=os.environ.get("DB_PASSWORD", "postgres")
+        password=os.environ.get("DB_PASSWORD", "postgres"),
+        connect_timeout=5
     )
 
 
