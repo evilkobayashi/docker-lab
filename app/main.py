@@ -21,12 +21,15 @@ def index():
 
 @app.route("/health")
 def health():
+    conn = None
     try:
         conn = get_db_connection()
-        conn.close()
         return jsonify({"status": "healthy", "db": "connected"})
     except Exception as e:
         return jsonify({"status": "unhealthy", "db": str(e)}), 500
+    finally:
+        if conn is not None:
+            conn.close()
 
 
 if __name__ == "__main__":

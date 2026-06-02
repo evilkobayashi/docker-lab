@@ -15,6 +15,13 @@ Client → Nginx :8080 → Flask API :5000 → PostgreSQL :5432
 - Docker Desktop 24+
 - Docker Compose v2+
 
+## Setup / Configuração
+
+```bash
+cp .env.example .env
+# Edit .env to change credentials if needed
+```
+
 ## How to run / Como executar
 
 ```bash

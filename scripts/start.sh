@@ -2,8 +2,7 @@
 set -e
 
 echo "Building and starting docker-lab..."
-docker compose build
-docker compose up -d
+docker compose up --build -d
 
 echo ""
 echo "Services running:"
